@@ -20,3 +20,7 @@ Enter virtual environment (first time round):
 Re-enter virtual environment:
 
 `& ((poetry env info --path) +"\Script\activate.ps1")`
+***
+## Testing
+
+`poetry run pytest`
